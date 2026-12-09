@@ -1,17 +1,17 @@
 # こんにちは、あやっぴーです 👋
 東京テクニカルカレッジ **IoT+AI科** の学生です。  
-主に Python を書いていて、いまは React / TypeScript と AWS、AI を勉強しています。
+主に Python を書いていて、IoT（ESP32）や Web（React / TypeScript）、AIエージェントの開発環境づくり、自宅サーバー運用に取り組んでいます。
 Hi, I'm **ayappy**. I'm a vocational student in Japan.  
-I mainly write Python, and I'm learning React, TypeScript, AWS, and AI.
+I mainly write Python, and I'm working on IoT (ESP32), web development with React / TypeScript, AI-agent development tooling, and running a home server.
 ## About me
 - Pronouns: he / あやっぴー
 - 🎸 ギターとベースを弾きます
 - 🤘 メタルが好きです（X JAPAN ファン）
 - 📍 Japan
 ## Now
-学校でプログラミング・クラウド・AI を学んでいます。  
-Web（React / TypeScript）も勉強中です。
-I'm studying programming, cloud, and AI at school, and learning web development with React and TypeScript.
+学校でプログラミング・AI を学んでいます。  
+個人では IoT（ESP32）や Web（React / TypeScript）のものづくり、AIエージェントの開発環境づくり、自宅サーバー（Ubuntu / Samba）の構築・運用やログイン通知の仕組みづくりに取り組んでいます。
+I'm studying programming and AI at school, and working on IoT (ESP32), web development with React and TypeScript, AI-agent tooling, and a home server (Ubuntu / Samba) in my own time.
 ## Languages & tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
